@@ -1,4 +1,4 @@
-# CozyGit
+# CozyGit 
 CozyGit is a Git GUI client for Windows aiming for simplicity and ease of use.
 
 It's also a standalone portable EXE file of around 1 MB in size with zero dependencies.  
