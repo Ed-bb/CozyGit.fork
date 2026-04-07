@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="DebugExternalDLL" />
+    <BuildType Name="DebugInternalDLL" />
+    <BuildType Name="ReleaseExternalDLL" />
+    <BuildType Name="ReleaseInternalDLL" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../CozyGit.csproj" Id="ffffffff-ffff-4fff-ffff-fffffffffff0">
+    <Platform Solution="*|x64" Project="x64" />
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
+  <Project Path="../LibGit2Sharp.csproj" Id="ffffffff-ffff-4fff-ffff-fffffffffff1">
+    <BuildType Project="Release" />
+    <Platform Solution="*|x64" Project="x64" />
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
+</Solution>
